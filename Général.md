@@ -7,3 +7,9 @@
 * var: cache et logs
 * vendor: librairies de composer
 * php bin/console list pour afficher les commandes
+* symfony console doctrine:database:create
+* symfony console doctrine:schema:update --force
+* symfony console make:entity
+* symfony console make:form
+* symfony console make:controller
+* symfony console make:crud
