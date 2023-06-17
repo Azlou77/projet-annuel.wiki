@@ -16,4 +16,5 @@
 * symfony console make:controller
 * symfony console make:crud
 * symfony console make:fixtures ProductsFixtures
-* symfony console doctrine:fixtures:load
+* php bin/console doctrine:fixtures:load --purge-exclusions=user 
+  pour charger les fausse  data. Exclut la table user de la purge de données
