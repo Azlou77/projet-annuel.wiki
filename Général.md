@@ -6,6 +6,8 @@
 * src: logique de l'application avec les Controllers
 * var: cache et logs
 * vendor: librairies de composer
+
+**Les commandes utiles: **
 * php bin/console list pour afficher les commandes
 * symfony console doctrine:database:create
 * symfony console doctrine:schema:update --force
@@ -13,3 +15,5 @@
 * symfony console make:form
 * symfony console make:controller
 * symfony console make:crud
+* symfony console make:fixtures ProductsFixtures
+* symfony console doctrine:fixtures:load
