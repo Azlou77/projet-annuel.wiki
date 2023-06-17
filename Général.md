@@ -7,7 +7,7 @@
 * var: cache et logs
 * vendor: librairies de composer
 
-**Les commandes utiles: **
+**Les commandes utiles:**
 * php bin/console list pour afficher les commandes
 * symfony console doctrine:database:create
 * symfony console doctrine:schema:update --force
