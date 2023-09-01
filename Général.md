@@ -8,13 +8,13 @@
 * vendor: librairies de composer
 
 **Les commandes utiles:**
-* php bin/console list pour afficher les commandes
-* symfony console doctrine:database:create
-* symfony console doctrine:schema:update --force
-* symfony console make:entity
-* symfony console make:form
-* symfony console make:controller
-* symfony console make:crud
-* symfony console make:fixtures ProductsFixtures
-* php bin/console doctrine:fixtures:load --purge-exclusions=user 
-  pour charger les fausse  data. Exclut la table user de la purge de données
+`* php bin/console list pour afficher les commandes`
+`* symfony console doctrine:database:create`
+`* symfony console doctrine:schema:update --force`
+`* symfony console make:entity`
+`* symfony console make:form`
+`* symfony console make:controller`
+`* symfony console make:crud`
+`* symfony console make:fixtures ProductsFixtures`
+`* php bin/console doctrine:fixtures:load --purge-exclusions=user `
+  `pour charger les fausse  data. Exclut la table user de la purge de données`
